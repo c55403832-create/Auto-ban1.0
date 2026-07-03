@@ -803,4 +803,4 @@ async def on_command_error(ctx, error):
 # ==================== RUN ====================
 
 if __name__ == '__main__':
-    bot.run(TOKEN)
+    bot.run(MTUyMjM4Mjk4NzY1NDg1NjgyNQ.GfEiuY.7l1vKytMSOMeRMUTbTzeAVtplzed_LVpfOY9Yk)
